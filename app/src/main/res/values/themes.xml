@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SpendWit" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="SpendWitDatePickerTheme" parent="android:Theme.Material.Light.Dialog">
+        <item name="android:colorAccent">@color/primary_color</item>
+        <item name="android:colorPrimary">@color/primary_color</item>
+        <item name="android:colorSecondary">@color/secondary_color</item>
+    </style>
+</resources>

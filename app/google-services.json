@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "321527537158",
+    "project_id": "spendwit",
+    "storage_bucket": "spendwit.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:321527537158:android:745cf572319611d590ad87",
+        "android_client_info": {
+          "package_name": "com.app.spendwit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "321527537158-8o2rp2091ulelgkf5t2dug7socjjp5br.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.spendwit",
+            "certificate_hash": "eb0a0f77ab40731768df3011a4071e6ae30aecfa"
+          }
+        },
+        {
+          "client_id": "321527537158-q1kl6t61um1ng2iel3mn6g0clo1rgful.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZWpBYoNR92lmicrgmBUaM17ADUUkhx98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "321527537158-q1kl6t61um1ng2iel3mn6g0clo1rgful.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

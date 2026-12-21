@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Top lightbulb rays -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,1.5A0.8,0.8 0 0,1 12.8,2.3L12.8,3.6A0.8,0.8 0 0,1 11.2,3.6L11.2,2.3A0.8,0.8 0 0,1 12,1.5Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M7.2,3.2A0.8,0.8 0 0,1 8.3,3.4L9.2,4.5A0.8,0.8 0 0,1 7.9,5.5L7.0,4.4A0.8,0.8 0 0,1 7.2,3.2Z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M16.8,3.2A0.8,0.8 0 0,1 17.0,4.4L16.1,5.5A0.8,0.8 0 0,1 14.8,4.5L15.7,3.4A0.8,0.8 0 0,1 16.8,3.2Z" />
+
+    <!-- Lightbulb head with checkmark cutout -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M12,5.3A3.7,3.7 0 1,1 12,12.7A3.7,3.7 0 1,1 12,5.3ZM10.0,8.9L11.3,10.2L14.1,7.4L14.9,8.2L11.3,11.8L9.2,9.7Z" />
+
+    <!-- Wallet body with top slot cutout, clasp cutout, and clasp dot -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M5.5,11.6L8.2,11.6A4.4,4.4 0 0,0 15.8,11.6L18.5,11.6A2.2,2.2 0 0,1 20.7,13.8L20.7,14.3L16.2,14.3A2.1,2.1 0 0,0 16.2,18.5L20.7,18.5L20.7,19.3A2.2,2.2 0 0,1 18.5,21.5L5.5,21.5A2.2,2.2 0 0,1 3.3,19.3L3.3,13.8A2.2,2.2 0 0,1 5.5,11.6ZM6.1,12.8A0.7,0.7 0 0,0 6.1,14.2L8.9,14.2A4.6,4.6 0 0,1 7.8,12.8ZM16.2,12.8A4.6,4.6 0 0,1 15.1,14.2L17.9,14.2A0.7,0.7 0 0,0 17.9,12.8Z" />
+
+    <!-- Wallet clasp pill with inner dot cutout -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M16.3,15.0L20.4,15.0A1.3,1.3 0 0,1 21.7,16.3L21.7,16.5A1.3,1.3 0 0,1 20.4,17.8L16.3,17.8A1.4,1.4 0 0,1 14.9,16.4A1.4,1.4 0 0,1 16.3,15.0ZM16.6,15.8A0.6,0.6 0 1,0 16.6,17.0A0.6,0.6 0 1,0 16.6,15.8Z" />
+</vector>

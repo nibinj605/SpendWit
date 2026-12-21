@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SpendWitDatePickerTheme" parent="android:Theme.Material.Dialog">
+        <item name="android:colorAccent">@color/primary_color_dark</item>
+        <item name="android:colorPrimary">@color/primary_color_dark</item>
+        <item name="android:colorSecondary">@color/secondary_color</item>
+    </style>
+</resources>
